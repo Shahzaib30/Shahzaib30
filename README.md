@@ -1,11 +1,11 @@
 ```console
 shahzaib@gh:~$ whoami
-Shahzaib Shafique
+Shahzaib S
 
 shahzaib@gh:~$ tree -L 1 ~/focus
 ~/focus
 ├── ai      agents · rag · llms · fine-tuning
-├── web     next.js · react · fastapi · postgresql
+├── web     next.js · fastapi · postgresql · mongodb
 └── cyber   ai security · linux · networking · reverse eng
 
 shahzaib@gh:~$ cat ~/now
